@@ -40,5 +40,11 @@
         "date": "2025-05-01",
         "filename": "nzism-data/NZISM-ISM Document-V.-3.9-April-2025.xml",
         "fileversion": 2
+    },
+    {
+        "version": "4.0",
+        "date": "2026-12-01",
+        "filename": "nzism-data/NZISM-ISM Document-V.-4-December-2026.xml",
+        "fileversion": 2
     }
 ]
